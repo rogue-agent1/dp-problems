@@ -1,6 +1,6 @@
-# dp_problems
+# dp-problems
 
-Classic DP problems — knapsack, LCS, LIS, coin change, edit dist
+Dynamic Programming Problem Collection. Zero-dependency, single-file Python CLI.
 
 ## Usage
 
